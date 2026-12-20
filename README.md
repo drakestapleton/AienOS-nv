@@ -13,13 +13,13 @@ This repository describes AienOS and links its parts. It publishes no releases.
 
 | Part | Where |
 |---|---|
-| **Sovereign Intelligence**, built on AienOS: the front door (install, releases, the Omega wizard) | [aien-dev/sovereign-intelligence](https://github.com/aien-dev/sovereign-intelligence) |
-| **Aienux**: the kernel, with its USB and VM artifacts (release `alpha-0.1`) | [aien-dev/aienux](https://github.com/aien-dev/aienux) |
-| **Omega**: the language, its seeded compiler and its units | [aien-dev/omega-mv](https://github.com/aien-dev/omega-mv) |
-| **CUDA++**: GPU programming without NVIDIA's user-space stack | [aien-dev/CUDApp](https://github.com/aien-dev/CUDApp) |
-| The engine (Sovereign Core) | [aien-dev/aien-sovereign-core-mv](https://github.com/aien-dev/aien-sovereign-core-mv) |
+| **Sovereign Intelligence**, built on AienOS: the front door (install, releases, the Omega wizard) | [drakestapleton/sovereign-intelligence](https://interplane.io/drakestapleton/sovereign-intelligence) |
+| **Aienux**: the kernel, with its USB and VM artifacts (release `alpha-0.1`) | [drakestapleton/aienux](https://interplane.io/drakestapleton/aienux) |
+| **Omega**: the language, its seeded compiler and its units | [drakestapleton/omega-mv](https://interplane.io/drakestapleton/omega-mv) |
+| **CUDA++**: GPU programming without NVIDIA's user-space stack | [drakestapleton/CUDApp](https://interplane.io/drakestapleton/CUDApp) |
+| The engine (Sovereign Core) | [drakestapleton/aien-sovereign-core-mv](https://interplane.io/drakestapleton/aien-sovereign-core-mv) |
 
-What I am building, in plain words, and where each piece stands: [WHAT-I-AM-BUILDING.md](https://github.com/aien-dev/sovereign-intelligence/blob/main/docs/WHAT-I-AM-BUILDING.md) in sovereign-intelligence.
+What I am building, in plain words, and where each piece stands: [WHAT-I-AM-BUILDING.md](https://interplane.io/drakestapleton/sovereign-intelligence) in sovereign-intelligence.
 More: https://www.aienos.com/
 
 Licensed under the Apache License 2.0 with LLVM Exceptions ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).
