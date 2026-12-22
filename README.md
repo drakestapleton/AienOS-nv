@@ -1,3 +1,5 @@
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to **sovereign-intelligence** ([Interplane](https://interplane.io/drakestapleton/sovereign-intelligence) | [GitHub](https://github.com/drakestapleton/sovereign-intelligence)) and **omega-mv** ([Interplane](https://interplane.io/drakestapleton/omega-mv) | [GitHub](https://github.com/drakestapleton/omega-mv)), specifically `si/front-door/`.
+
 # AienOS
 
 AienOS is the operating system I am building: my own kernel, my own language and my own GPU
